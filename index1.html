@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        
+    </head>
+    <body>
+        <input id="id1" type="number" min="100" max="300" required>
+        <button onclick="myfunction()">
+            ok
+        </button>
+        <p id="result"></p>
+        <script>
+            function myfunction(){
+                var inpobj=document.getElementById("id1");
+                if(!inpobj.checkValidity()){
+                    document.getElementById("result").innerHTML=inpobj.validationMessage;
+                }
+                else{
+                    document.getElementById("result").innerHTML="Input OK";
+                }
+            }
+        </script>
+    </body>
+</html>
